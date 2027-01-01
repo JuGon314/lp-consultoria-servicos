@@ -727,7 +727,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
       gap: 14px;
       text-align: center;
     }
@@ -746,31 +746,6 @@
     .footer__notice a:hover {
       opacity: 0.85;
       text-decoration: underline;
-    }
-
-    .footer__back {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.8125rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      padding: 7px 13px;
-      border-radius: var(--radius-full);
-      border: 1px solid var(--border-subtle);
-      background: rgba(30, 41, 59, 0.45);
-      transition: color var(--transition), border-color var(--transition), background-color var(--transition);
-    }
-
-    .footer__back:hover {
-      color: var(--text-primary);
-      border-color: var(--border-cyan);
-      background: rgba(30, 41, 59, 0.9);
-    }
-
-    .footer__back svg {
-      width: 14px;
-      height: 14px;
     }
 
     /* Modal de Agendamento Demonstrativo */
@@ -1001,11 +976,6 @@
 
       .final-cta__card {
         padding: 48px 40px;
-      }
-
-      .footer__inner {
-        flex-direction: row;
-        text-align: left;
       }
     }
 
@@ -1326,13 +1296,6 @@
         Modelo demonstrativo — feito por
         <a href="https://instagram.com/lp.paracriadores" target="_blank" rel="noopener noreferrer">@lp.paracriadores</a>
       </p>
-      <a class="footer__back" href="../../index.html">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="19" y1="12" x2="5" y2="12"></line>
-          <polyline points="12 19 5 12 12 5"></polyline>
-        </svg>
-        <span>Voltar ao início</span>
-      </a>
     </div>
   </footer>
 
@@ -1400,7 +1363,6 @@
         <p class="modal__feedback-text" id="booking-summary-text">
           No fluxo real, o cliente receberia a confirmação no e-mail e o link da videochamada automaticamente.
         </p>
-        <button type="button" class="btn-primary" id="finish-booking">Voltar para a página</button>
       </div>
     </div>
   </div>
@@ -1410,7 +1372,6 @@
       const modal = document.getElementById("booking-modal");
       const closeBtn = document.getElementById("close-booking");
       const confirmBtn = document.getElementById("confirm-booking");
-      const finishBtn = document.getElementById("finish-booking");
       const formView = document.getElementById("booking-form-view");
       const successView = document.getElementById("booking-success-view");
       const summaryText = document.getElementById("booking-summary-text");
@@ -1483,11 +1444,10 @@
           "</span>. No fluxo real, o link da reunião seria enviado automaticamente por e-mail ou WhatsApp.";
         formView.style.display = "none";
         successView.setAttribute("data-visible", "true");
-        finishBtn.focus();
+        closeBtn.focus();
       });
 
       closeBtn.addEventListener("click", closeModal);
-      finishBtn.addEventListener("click", closeModal);
 
       modal.addEventListener("click", function (event) {
         if (event.target === modal) {
