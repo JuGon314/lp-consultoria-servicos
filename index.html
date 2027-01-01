@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Consultoria 1:1 de Estratégia & Posicionamento — Transforme seguidores em clientes com clareza de oferta e uma apresentação profissional." />
+  <meta name="theme-color" content="#0F172A" />
+  <title>Estratégia &amp; Posicionamento — Consultoria 1:1</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='none' stroke='%238B5CF6' stroke-width='4'/%3E%3Cpath d='M20 42L32 20l12 22' fill='none' stroke='%2338BDF8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='38' r='3.5' fill='%23F8FAFC'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-primary: #0F172A;
+      --bg-card: #1E293B;
+      --bg-card-elevated: #243247;
+      --accent-primary: #8B5CF6;
+      --accent-primary-hover: #7C3AED;
+      --accent-secondary: #38BDF8;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-accent: rgba(139, 92, 246, 0.55);
+      --border-cyan: rgba(56, 189, 248, 0.36);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      --shadow-card: 0 18px 44px -20px rgba(2, 6, 23, 0.8);
+      --shadow-featured: 0 24px 56px -18px rgba(139, 92, 246, 0.32), 0 14px 36px -16px rgba(2, 6, 23, 0.85);
+      --shadow-cta: 0 14px 34px -10px rgba(139, 92, 246, 0.55);
+      --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100dvh;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      background-image:
+        radial-gradient(circle at 20% -2%, rgba(139, 92, 246, 0.22), transparent 44%),
+        radial-gradient(circle at 86% 10%, rgba(56, 189, 248, 0.13), transparent 36%),
+        radial-gradient(circle at 50% 92%, rgba(139, 92, 246, 0.14), transparent 45%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-secondary);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      background: var(--accent-primary);
+      color: var(--text-primary);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 700;
+      z-index: 200;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* Topbar */
+    .topbar {
+      padding: 20px 0 8px;
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .brand__mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 18px -6px rgba(139, 92, 246, 0.55);
+      flex-shrink: 0;
+    }
+
+    .brand__mark svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
+    .topbar__nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .topbar__link {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: rgba(30, 41, 59, 0.58);
+      transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+      white-space: nowrap;
+    }
+
+    .topbar__link:hover {
+      color: var(--text-primary);
+      border-color: var(--border-cyan);
+      background: rgba(30, 41, 59, 0.92);
+    }
+
+    /* 1. Hero */
+    .hero {
+      padding: 52px 0 44px;
+      text-align: center;
+    }
+
+    .hero__inner {
+      max-width: 720px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-cyan);
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent-secondary);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .badge__dot {
+      width: 7px;
+      height: 7px;
+      border-radius: var(--radius-full);
+      background-color: var(--accent-secondary);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.22);
+      flex-shrink: 0;
+    }
+
+    .hero__title {
+      font-size: clamp(2.125rem, 6.2vw, 3.625rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      color: var(--text-primary);
+      margin-bottom: 18px;
+    }
+
+    .hero__title-accent {
+      background: linear-gradient(120deg, var(--text-primary) 20%, var(--accent-secondary) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero__subtitle {
+      font-size: clamp(1.03125rem, 2.5vw, 1.25rem);
+      color: var(--text-secondary);
+      max-width: 580px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 320px;
+      min-height: 54px;
+      padding: 14px 26px;
+      border: none;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-primary-hover));
+      color: var(--text-primary);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      box-shadow: var(--shadow-cta);
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 18px 38px -10px rgba(139, 92, 246, 0.7);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary svg,
+    .btn-secondary svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .btn-primary:hover svg,
+    .btn-secondary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 50px;
+      padding: 13px 22px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: rgba(15, 23, 42, 0.55);
+      color: var(--text-primary);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-secondary);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .hero__meta {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 22px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .hero__meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero__meta-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent-secondary);
+      flex-shrink: 0;
+    }
+
+    /* Section Headers */
+    .section {
+      padding: 44px 0;
+    }
+
+    .section__header {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 36px;
+    }
+
+    .section__kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent-secondary);
+      margin-bottom: 10px;
+    }
+
+    .section__title {
+      font-size: clamp(1.5rem, 4vw, 2.125rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .section__desc {
+      font-size: 0.96875rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* 2. Formatos de Atendimento (2 cards) */
+    .formats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .format-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition), border-color var(--transition);
+    }
+
+    .format-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+
+    .format-card--featured {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(139, 92, 246, 0.18), transparent 46%),
+        radial-gradient(circle at 0% 100%, rgba(56, 189, 248, 0.1), transparent 42%),
+        var(--bg-card);
+      border: 1.5px solid var(--border-accent);
+      box-shadow: var(--shadow-featured);
+    }
+
+    .format-card--featured::before {
+      content: "";
+      position: absolute;
+      inset: 0 24px auto;
+      height: 3px;
+      border-radius: 0 0 999px 999px;
+      background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+    }
+
+    .format-card--featured:hover {
+      border-color: var(--accent-primary);
+    }
+
+    .format-card__top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .format-card__meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: var(--radius-full);
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.78125rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .format-card--featured .format-card__meta {
+      border-color: rgba(139, 92, 246, 0.32);
+      color: var(--text-primary);
+    }
+
+    .format-card__popular {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-secondary);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .format-card__popular svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+
+    .format-card__title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .format-card__summary {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .format-card__divider {
+      height: 1px;
+      background: var(--border-subtle);
+      margin-bottom: 22px;
+    }
+
+    .format-card__label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .format-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-grow: 1;
+    }
+
+    .format-list__item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      line-height: 1.5;
+    }
+
+    .check-badge {
+      width: 21px;
+      height: 21px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-secondary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .format-card--featured .check-badge {
+      background: rgba(139, 92, 246, 0.22);
+      color: var(--accent-secondary);
+    }
+
+    .check-badge svg {
+      width: 12px;
+      height: 12px;
+      display: block;
+    }
+
+    .format-card .btn-primary {
+      max-width: none;
+      min-height: 50px;
+      font-size: 0.9375rem;
+    }
+
+    .format-card__footnote {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    /* 3. Como Funciona + Depoimento */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .step-item__num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-secondary);
+      font-size: 0.8125rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .step-item__title {
+      font-size: 0.96875rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .step-item__text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .testimonial-card {
+      position: relative;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-card);
+      max-width: 780px;
+      margin-inline: auto;
+    }
+
+    .testimonial-card__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .testimonial-card__quote-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      color: var(--accent-primary);
+      display: grid;
+      place-items: center;
+    }
+
+    .testimonial-card__quote-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .testimonial-card__tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-secondary);
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .testimonial-card__quote {
+      font-size: clamp(1.0625rem, 2.4vw, 1.25rem);
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.65;
+      letter-spacing: -0.01em;
+      margin-bottom: 22px;
+    }
+
+    .testimonial-card__author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .testimonial-card__avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-full);
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.32), rgba(56, 189, 248, 0.28));
+      border: 1px solid rgba(139, 92, 246, 0.45);
+      display: grid;
+      place-items: center;
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+
+    .testimonial-card__name {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .testimonial-card__role {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    /* 4. Chamada Final */
+    .final-cta {
+      padding: 28px 0 56px;
+    }
+
+    .final-cta__card {
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.22), transparent 60%),
+        var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 36px 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .final-cta__title {
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      max-width: 560px;
+      margin: 0 auto 12px;
+    }
+
+    .final-cta__text {
+      font-size: 0.96875rem;
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin: 0 auto 26px;
+      line-height: 1.65;
+    }
+
+    .final-cta__note {
+      margin-top: 14px;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    /* Rodapé */
+    .footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 26px 0 38px;
+    }
+
+    .footer__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: center;
+    }
+
+    .footer__notice {
+      font-size: 0.84375rem;
+      color: var(--text-secondary);
+    }
+
+    .footer__notice a {
+      color: var(--accent-secondary);
+      font-weight: 700;
+      transition: opacity var(--transition);
+    }
+
+    .footer__notice a:hover {
+      opacity: 0.85;
+      text-decoration: underline;
+    }
+
+    .footer__back {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 7px 13px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: rgba(30, 41, 59, 0.45);
+      transition: color var(--transition), border-color var(--transition), background-color var(--transition);
+    }
+
+    .footer__back:hover {
+      color: var(--text-primary);
+      border-color: var(--border-cyan);
+      background: rgba(30, 41, 59, 0.9);
+    }
+
+    .footer__back svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* Modal de Agendamento Demonstrativo */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition), visibility var(--transition);
+      z-index: 300;
+    }
+
+    .modal-backdrop[data-open="true"] {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 460px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: 0 28px 64px -18px rgba(2, 6, 23, 0.92);
+      transform: translateY(12px) scale(0.98);
+      transition: transform var(--transition);
+    }
+
+    .modal-backdrop[data-open="true"] .modal {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal__head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .modal__title {
+      font-size: 1.125rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .modal__sub {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .modal__close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(15, 23, 42, 0.65);
+      color: var(--text-secondary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: color var(--transition), border-color var(--transition);
+    }
+
+    .modal__close:hover {
+      color: var(--text-primary);
+      border-color: var(--border-cyan);
+    }
+
+    .modal__group {
+      margin-bottom: 16px;
+    }
+
+    .modal__label {
+      display: block;
+      font-size: 0.78125rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .option-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .option-grid--slots {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(15, 23, 42, 0.6);
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: border-color var(--transition), background-color var(--transition), color var(--transition);
+    }
+
+    .option-btn:hover {
+      border-color: rgba(148, 163, 184, 0.4);
+      color: var(--text-primary);
+    }
+
+    .option-btn[aria-pressed="true"] {
+      border-color: var(--accent-secondary);
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--text-primary);
+    }
+
+    .option-btn__sub {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .modal__demo-alert {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      line-height: 1.55;
+      margin-bottom: 18px;
+    }
+
+    .modal .btn-primary {
+      max-width: none;
+      min-height: 48px;
+      font-size: 0.9375rem;
+    }
+
+    .modal__feedback {
+      display: none;
+      text-align: center;
+      padding: 8px 0 4px;
+    }
+
+    .modal__feedback[data-visible="true"] {
+      display: block;
+    }
+
+    .modal__feedback-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid var(--border-cyan);
+      color: var(--accent-secondary);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 14px;
+    }
+
+    .modal__feedback-title {
+      font-size: 1.125rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .modal__feedback-text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .modal__feedback-highlight {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* Responsive Desktop Breakpoints */
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 28px;
+      }
+
+      .hero {
+        padding: 72px 0 56px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+
+      .formats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .format-card {
+        padding: 34px 30px;
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .step-item {
+        flex-direction: column;
+        padding: 24px 22px;
+      }
+
+      .testimonial-card {
+        padding: 34px 36px;
+      }
+
+      .final-cta__card {
+        padding: 48px 40px;
+      }
+
+      .footer__inner {
+        flex-direction: row;
+        text-align: left;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#topo" class="brand" id="topo">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F8FAFC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18L12 5l8 13"></path>
+            <circle cx="12" cy="15" r="2" fill="#F8FAFC" stroke="none"></circle>
+          </svg>
+        </span>
+        <span>Estratégia &amp; Posicionamento</span>
+      </a>
+
+      <nav class="topbar__nav" aria-label="Navegação rápida">
+        <a class="topbar__link" href="#formatos">Formatos</a>
+        <a class="topbar__link" href="#como-funciona">Como funciona</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <span class="badge">
+          <span class="badge__dot" aria-hidden="true"></span>
+          CONSULTORIA 1:1
+        </span>
+
+        <h1 id="hero-title" class="hero__title">
+          Estratégia &amp; <span class="hero__title-accent">Posicionamento</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Transforme seguidores em clientes com clareza de oferta e uma apresentação profissional.
+        </p>
+
+        <div class="hero__actions">
+          <button type="button" class="btn-primary" data-open-booking="Conversa Inicial">
+            <span>Agendar Conversa Inicial</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="hero__meta" aria-label="Diferenciais do atendimento">
+          <span class="hero__meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Atendimento 100% online</span>
+          </span>
+          <span class="hero__meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Plano aplicável desde a 1ª sessão</span>
+          </span>
+          <span class="hero__meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Para consultores, designers, professores e terapeutas</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Formatos de Atendimento -->
+    <section id="formatos" class="section" aria-labelledby="formatos-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__kicker">Formatos de Atendimento</span>
+          <h2 id="formatos-title" class="section__title">Escolha o formato ideal para o seu momento</h2>
+          <p class="section__desc">
+            Dois caminhos objetivos para organizar sua comunicação, valorizar seu serviço e facilitar a decisão de quem chega ao seu perfil.
+          </p>
+        </div>
+
+        <div class="formats-grid">
+          <!-- Card 1: Diagnóstico -->
+          <article class="format-card" aria-labelledby="card-diagnostico-title">
+            <div class="format-card__top">
+              <span class="format-card__meta">Sessão única • Online</span>
+            </div>
+
+            <h3 id="card-diagnostico-title" class="format-card__title">Diagnóstico</h3>
+            <p class="format-card__summary">
+              Revisão de bio, destaques e plano de ação em 60 minutos.
+            </p>
+
+            <div class="format-card__divider" aria-hidden="true"></div>
+
+            <p class="format-card__label">O que está incluso</p>
+            <ul class="format-list">
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Auditoria completa de bio, proposta de valor e link da bio</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Organização estratégica dos destaques para gerar confiança</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Encontro ao vivo de 60 minutos com gravação disponível</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Plano de ação priorizado para aplicar nos próximos 15 dias</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn-secondary" data-open-booking="Diagnóstico">
+              <span>Agendar Diagnóstico</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <p class="format-card__footnote">Ideal para ajustes rápidos e direcionamento imediato</p>
+          </article>
+
+          <!-- Card 2: Mentoria Mensal (Mais procurado) -->
+          <article class="format-card format-card--featured" aria-labelledby="card-mentoria-title">
+            <div class="format-card__top">
+              <span class="format-card__meta">Vagas limitadas • 4 semanas</span>
+              <span class="format-card__popular">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"></path>
+                </svg>
+                Mais procurado
+              </span>
+            </div>
+
+            <h3 id="card-mentoria-title" class="format-card__title">Mentoria Mensal</h3>
+            <p class="format-card__summary">
+              4 encontros + acompanhamento direto.
+            </p>
+
+            <div class="format-card__divider" aria-hidden="true"></div>
+
+            <p class="format-card__label">O que está incluso</p>
+            <ul class="format-list">
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>4 encontros individuais semanais ao vivo (60 min cada)</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Estruturação completa da oferta, precificação e posicionamento</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Revisão de bio, destaques, página de apresentação e roteiro de venda</span>
+              </li>
+              <li class="format-list__item">
+                <span class="check-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </span>
+                <span>Acompanhamento direto via WhatsApp durante as 4 semanas</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn-primary" data-open-booking="Mentoria Mensal">
+              <span>Agendar Conversa para Mentoria</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <p class="format-card__footnote">Acompanhamento próximo do diagnóstico à implementação</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Como Funciona / Depoimento -->
+    <section id="como-funciona" class="section" aria-labelledby="como-funciona-title">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__kicker">Como Funciona</span>
+          <h2 id="como-funciona-title" class="section__title">Processo simples, direto e orientado a resultado</h2>
+        </div>
+
+        <ol class="steps-grid" style="list-style: none;">
+          <li class="step-item">
+            <span class="step-item__num" aria-hidden="true">01</span>
+            <div>
+              <h3 class="step-item__title">Conversa inicial</h3>
+              <p class="step-item__text">Alinhamos seu momento, público e objetivo em um papo rápido de 15 minutos.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-item__num" aria-hidden="true">02</span>
+            <div>
+              <h3 class="step-item__title">Clareza de oferta</h3>
+              <p class="step-item__text">Ajustamos posicionamento, apresentação do serviço e pontos de conversão no perfil.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-item__num" aria-hidden="true">03</span>
+            <div>
+              <h3 class="step-item__title">Execução com direção</h3>
+              <p class="step-item__text">Você sai com um plano objetivo para atrair pedidos de orçamento qualificados.</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Prova Social (1 card curto) -->
+        <article class="testimonial-card" aria-label="Depoimento de cliente">
+          <div class="testimonial-card__header">
+            <span class="testimonial-card__quote-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9.5 7H4v6h3.2c-.2 1.8-1.2 3.1-3.2 3.8V19c3.6-.8 5.5-3.4 5.5-7.4V7zm10.5 0h-5.5v6h3.2c-.2 1.8-1.2 3.1-3.2 3.8V19c3.6-.8 5.5-3.4 5.5-7.4V7z"></path>
+              </svg>
+            </span>
+            <span class="testimonial-card__tag">Resultado de cliente</span>
+          </div>
+
+          <blockquote class="testimonial-card__quote">
+            “Eu postava toda semana, mas ninguém entendia direito como me contratar. Depois da consultoria, ganhei clareza na minha oferta, reorganizei o perfil e fechei 3 novos clientes logo nas duas primeiras semanas.”
+          </blockquote>
+
+          <div class="testimonial-card__author">
+            <span class="testimonial-card__avatar" aria-hidden="true">MS</span>
+            <div>
+              <p class="testimonial-card__name">Marina Silveira</p>
+              <p class="testimonial-card__role">Designer de Identidade Visual • Mentoria Mensal</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Chamada Final -->
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <div class="container">
+        <div class="final-cta__card">
+          <h2 id="final-cta-title" class="final-cta__title">Pronto para transformar seu perfil em um canal de clientes?</h2>
+          <p class="final-cta__text">
+            Reserve uma conversa inicial gratuita para entendermos seu serviço e definir se o Diagnóstico ou a Mentoria Mensal faz mais sentido agora.
+          </p>
+          <button type="button" class="btn-primary" data-open-booking="Conversa Inicial">
+            <span>Agendar Conversa Inicial</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <p class="final-cta__note">Sem compromisso • Duração média de 15 minutos online</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé de demonstração -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__notice">
+        Modelo demonstrativo — feito por
+        <a href="https://instagram.com/lp.paracriadores" target="_blank" rel="noopener noreferrer">@lp.paracriadores</a>
+      </p>
+      <a class="footer__back" href="../../index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>Voltar ao início</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Modal de Agendamento Demonstrativo -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" aria-hidden="true" data-open="false">
+    <div class="modal">
+      <div class="modal__head">
+        <div>
+          <h3 id="booking-modal-title" class="modal__title">Agendamento demonstrativo</h3>
+          <p class="modal__sub">Simulação de agenda do modelo @lp.paracriadores</p>
+        </div>
+        <button type="button" class="modal__close" id="close-booking" aria-label="Fechar janela de agendamento">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="booking-form-view">
+        <div class="modal__group">
+          <span class="modal__label">Formato de interesse</span>
+          <div class="option-grid" role="group" aria-label="Selecione o formato">
+            <button type="button" class="option-btn" data-format="Conversa Inicial" aria-pressed="true">
+              Conversa Inicial (15 min)
+              <span class="option-btn__sub">Alinhamento rápido para definir o melhor formato</span>
+            </button>
+            <button type="button" class="option-btn" data-format="Diagnóstico" aria-pressed="false">
+              Diagnóstico
+              <span class="option-btn__sub">Sessão única • Online • 60 minutos</span>
+            </button>
+            <button type="button" class="option-btn" data-format="Mentoria Mensal" aria-pressed="false">
+              Mentoria Mensal (Mais procurado)
+              <span class="option-btn__sub">4 encontros + acompanhamento direto • 4 semanas</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal__group">
+          <span class="modal__label">Horário sugerido</span>
+          <div class="option-grid option-grid--slots" role="group" aria-label="Selecione um horário demonstrativo">
+            <button type="button" class="option-btn" data-slot="Terça • 10h00" aria-pressed="true">Terça • 10h00</button>
+            <button type="button" class="option-btn" data-slot="Quarta • 15h00" aria-pressed="false">Quarta • 15h00</button>
+            <button type="button" class="option-btn" data-slot="Quinta • 19h00" aria-pressed="false">Quinta • 19h00</button>
+            <button type="button" class="option-btn" data-slot="Sexta • 11h00" aria-pressed="false">Sexta • 11h00</button>
+          </div>
+        </div>
+
+        <p class="modal__demo-alert">
+          Esta é uma página demonstrativa. Em um projeto real, este botão conecta diretamente à sua agenda (Cal.com, Calendly ou WhatsApp).
+        </p>
+
+        <button type="button" class="btn-primary" id="confirm-booking">
+          <span>Simular agendamento</span>
+        </button>
+      </div>
+
+      <div class="modal__feedback" id="booking-success-view" data-visible="false" aria-live="polite">
+        <div class="modal__feedback-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h4 class="modal__feedback-title">Agendamento simulado</h4>
+        <p class="modal__feedback-text" id="booking-summary-text">
+          No fluxo real, o cliente receberia a confirmação no e-mail e o link da videochamada automaticamente.
+        </p>
+        <button type="button" class="btn-primary" id="finish-booking">Voltar para a página</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById("booking-modal");
+      const closeBtn = document.getElementById("close-booking");
+      const confirmBtn = document.getElementById("confirm-booking");
+      const finishBtn = document.getElementById("finish-booking");
+      const formView = document.getElementById("booking-form-view");
+      const successView = document.getElementById("booking-success-view");
+      const summaryText = document.getElementById("booking-summary-text");
+      const openTriggers = document.querySelectorAll("[data-open-booking]");
+      const formatButtons = document.querySelectorAll("[data-format]");
+      const slotButtons = document.querySelectorAll("[data-slot]");
+
+      let selectedFormat = "Conversa Inicial";
+      let selectedSlot = "Terça • 10h00";
+      let lastTrigger = null;
+
+      function setFormat(format) {
+        selectedFormat = format;
+        formatButtons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-format") === format ? "true" : "false");
+        });
+      }
+
+      function setSlot(slot) {
+        selectedSlot = slot;
+        slotButtons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-slot") === slot ? "true" : "false");
+        });
+      }
+
+      function openModal(format, triggerEl) {
+        lastTrigger = triggerEl || null;
+        setFormat(format || "Conversa Inicial");
+        formView.style.display = "block";
+        successView.setAttribute("data-visible", "false");
+        modal.setAttribute("data-open", "true");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        modal.setAttribute("data-open", "false");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (lastTrigger) {
+          lastTrigger.focus();
+        }
+      }
+
+      openTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          openModal(trigger.getAttribute("data-open-booking"), trigger);
+        });
+      });
+
+      formatButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setFormat(btn.getAttribute("data-format"));
+        });
+      });
+
+      slotButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setSlot(btn.getAttribute("data-slot"));
+        });
+      });
+
+      confirmBtn.addEventListener("click", function () {
+        summaryText.innerHTML =
+          'Reserva demonstrativa para <span class="modal__feedback-highlight">' +
+          selectedFormat +
+          '</span> em <span class="modal__feedback-highlight">' +
+          selectedSlot +
+          "</span>. No fluxo real, o link da reunião seria enviado automaticamente por e-mail ou WhatsApp.";
+        formView.style.display = "none";
+        successView.setAttribute("data-visible", "true");
+        finishBtn.focus();
+      });
+
+      closeBtn.addEventListener("click", closeModal);
+      finishBtn.addEventListener("click", closeModal);
+
+      modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && modal.getAttribute("data-open") === "true") {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
